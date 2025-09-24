@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Code Decoder And Encoder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1><span style="color: rgb(140, 179, 140);">BINARY</span> <span style="color: rgb(166, 144, 120);">CODE</span> <span style="color: rgb(175, 188, 214);">DECODER</span></h1>
+        <input id="input" placeholder="Enter binary code or text "></input>
+        <button onclick="convertBinary()">Convert</button>
+        <input id="output" placeholder="Output" readonly></input>
+        
+        <button onclick="toggleHelp()">Help</button>
+        <div id="helpBox">  
+            <p> A = 1101 | B = 10110 | C = 0001 | D = 0110 | E = 111
+                <br>
+                F = 00101 | G = 01001 | H = 00001 | I = 1010 | J = 010000
+                <br>
+                K = 10001 | L = 0111 | M = 11000 | N = 1001 | O = 0011
+                <br>
+                P = 11101 | Q = 11001 | R = 10000 | S = 01101 | T = 0101
+                <br>
+                U = 10111 | V = 000001 | W = 10101 | X = 001001 | Y = 0100001
+                <br>
+                Z = 11100 | space = 00000</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
